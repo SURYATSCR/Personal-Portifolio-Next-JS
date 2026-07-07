@@ -1,64 +1,124 @@
-import Image from "next/image";
+import React from 'react';
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <div className="min-h-screen bg-slate-950 text-slate-100 font-sans antialiased selection:bg-emerald-500 selection:text-slate-950">
+      
+      {/* Hero Section */}
+      <header className="max-w-4xl mx-auto px-6 pt-24 pb-12 md:pt-32">
+        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-medium bg-emerald-500/10 text-emerald-400 mb-6 border border-emerald-500/20">
+          <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Available in Jersey City, NJ
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
+        <h1 className="text-4xl md:text-6xl font-bold tracking-tight text-white mb-4">
+          Surya Chandra Reddy
+        </h1>
+        <p className="text-xl md:text-2xl font-medium text-slate-400 mb-6">
+          Senior Java Full Stack Engineer
+        </p>
+        <p className="text-base md:text-lg text-slate-400 max-w-2xl leading-relaxed mb-8">
+          Software Engineer with <strong className="text-emerald-400 font-semibold">5.5+ years of experience</strong> building scalable, high-performance enterprise applications in the Financial Services industry. Specializing in Wealth Management and Investment platforms.
+        </p>
+        <div className="flex flex-wrap gap-4">
+          <a href="https://www.linkedin.com/in/suryat9090" target="_blank" rel="noreferrer" className="px-5 py-2.5 rounded-lg bg-emerald-500 text-slate-950 font-semibold hover:bg-emerald-400 transition-all shadow-lg shadow-emerald-500/20">
+            Connect on LinkedIn
           </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
+          <a href="mailto:suryachandra.tscr@gmail.com" className="px-5 py-2.5 rounded-lg border border-slate-800 bg-slate-900 text-slate-300 font-medium hover:bg-slate-800 hover:text-white transition-all">
+            Contact Email
           </a>
         </div>
+      </header>
+
+      {/* Main Container */}
+      <main className="max-w-4xl mx-auto px-6 py-12 space-y-20">
+        
+        {/* Professional Impact / Companies */}
+        <section>
+          <h2 className="text-xs font-bold tracking-widest text-slate-400 uppercase border-b border-slate-900 pb-2 mb-6">
+            Proven Industry Impact
+          </h2>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+            {['BNY Mellon', 'JPMorgan Chase', 'Mastercard', 'ValueLabs'].map((company) => (
+              <div key={company} className="bg-slate-900/50 border border-slate-900 p-4 rounded-xl flex items-center justify-center">
+                <span className="font-semibold text-slate-300 tracking-wide text-sm">{company}</span>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* Technical Stack Grid */}
+        <section>
+          <h2 className="text-xs font-bold tracking-widest text-slate-400 uppercase border-b border-slate-900 pb-2 mb-6">
+            Technical Stack
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="bg-slate-900/40 border border-slate-900 p-6 rounded-xl">
+              <h3 className="text-sm font-bold text-emerald-400 tracking-wider uppercase mb-4">Backend Ecosystem</h3>
+              <p className="text-slate-300 leading-relaxed text-sm">
+                Java, Spring Boot, Spring MVC, REST APIs, Microservices Architecture, Kafka Event-Driven Systems, JUnit, Mockito.
+              </p>
+            </div>
+            <div className="bg-slate-900/40 border border-slate-900 p-6 rounded-xl">
+              <h3 className="text-sm font-bold text-emerald-400 tracking-wider uppercase mb-4">Frontend Engineering</h3>
+              <p className="text-slate-300 leading-relaxed text-sm">
+                Angular, JavaScript, TypeScript, HTML5, CSS3, Responsive Single Page Applications (SPAs).
+              </p>
+            </div>
+            <div className="bg-slate-900/40 border border-slate-900 p-6 rounded-xl">
+              <h3 className="text-sm font-bold text-emerald-400 tracking-wider uppercase mb-4">Cloud & DevOps</h3>
+              <p className="text-slate-300 leading-relaxed text-sm">
+                Docker, Kubernetes, Google Kubernetes Engine (GKE), AWS, Jenkins Pipelines, Enterprise Git Operations.
+              </p>
+            </div>
+            <div className="bg-slate-900/40 border border-slate-900 p-6 rounded-xl">
+              <h3 className="text-sm font-bold text-emerald-400 tracking-wider uppercase mb-4">Databases</h3>
+              <p className="text-slate-300 leading-relaxed text-sm">
+                Oracle Database, MySQL, MongoDB.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* Education & Focus */}
+        <section className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div>
+            <h2 className="text-xs font-bold tracking-widest text-slate-400 uppercase border-b border-slate-900 pb-2 mb-6">
+              Education
+            </h2>
+            <div className="space-y-4">
+              <div>
+                <h4 className="font-semibold text-white text-sm">Master of Science in Computer Science</h4>
+                <p className="text-xs text-slate-400">University of North Texas, USA</p>
+              </div>
+              <div>
+                <h4 className="font-semibold text-white text-sm">Bachelor of Technology in Information Technology</h4>
+                <p className="text-xs text-slate-400">Acharya Nagarjuna University, India</p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <h2 className="text-xs font-bold tracking-widest text-slate-400 uppercase border-b border-slate-900 pb-2 mb-6">
+              Current Engineering Focus
+            </h2>
+            <ul className="grid grid-cols-1 gap-2 text-sm text-slate-400">
+              <li className="flex items-center gap-2">✔ System Design & Distributed Systems</li>
+              <li className="flex items-center gap-2">✔ Cloud Native Architecture</li>
+              <li className="flex items-center gap-2">✔ High Performance Java Optimizations</li>
+            </ul>
+          </div>
+        </section>
+
+        {/* Philosophy Blockquote */}
+        <section className="text-center max-w-xl mx-auto pt-8">
+          <blockquote className="text-slate-400 italic font-medium">
+            "Building reliable software that solves real business problems."
+          </blockquote>
+        </section>
+
+        {/* Simple Footer */}
+        <footer className="pt-8 border-t border-slate-900 text-center text-xs text-slate-600">
+          <p>© {new Date().getFullYear()} Surya Chandra Reddy • Built with Next.js & Tailwind CSS • Hosted on Vercel</p>
+        </footer>
       </main>
     </div>
   );
