@@ -11,7 +11,7 @@ export default function Home() {
           Available in Jersey City, NJ
         </div>
         <h1 className="text-4xl md:text-6xl font-bold tracking-tight text-white mb-4">
-          Surya Chandra Reddy
+          Surya Chandra Tatireddy
         </h1>
         <p className="text-xl md:text-2xl font-medium text-slate-400 mb-6">
           Professional Java Full Stack Engineer
