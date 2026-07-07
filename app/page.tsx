@@ -14,7 +14,7 @@ export default function Home() {
           Surya Chandra Reddy
         </h1>
         <p className="text-xl md:text-2xl font-medium text-slate-400 mb-6">
-          Senior Java Full Stack Engineer
+          Professional Java Full Stack Engineer
         </p>
         <p className="text-base md:text-lg text-slate-400 max-w-2xl leading-relaxed mb-8">
           Software Engineer with <strong className="text-emerald-400 font-semibold">5.5+ years of experience</strong> building scalable, high-performance enterprise applications in the Financial Services industry. Specializing in Wealth Management and Investment platforms.
