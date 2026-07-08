@@ -8,7 +8,9 @@ export default function Home() {
       <header className="max-w-4xl mx-auto px-6 pt-24 pb-12 md:pt-32">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-medium bg-emerald-500/10 text-emerald-400 mb-6 border border-emerald-500/20">
           <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-          Available in Newyork City Metropolitan! Open for Relocation!
+          Available in Newyork City Metropolitan ! 
+          
+          Open for Relocation !
         </div>
         <h1 className="text-4xl md:text-6xl font-bold tracking-tight text-white mb-4">
           Surya Chandra Tatireddy
