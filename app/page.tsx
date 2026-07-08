@@ -32,17 +32,33 @@ export default function Home() {
       {/* Main Container */}
       <main className="max-w-4xl mx-auto px-6 py-12 space-y-20">
         
-        {/* Professional Impact / Companies */}
+        {/* Professional Impact & Experience */}
         <section>
-          <h2 className="text-xs font-bold tracking-widest text-slate-400 uppercase border-b border-slate-900 pb-2 mb-6">
+          <h2 className="text-xs font-bold tracking-widest text-slate-400 uppercase border-b border-slate-900 pb-2 mb-8">
             Proven Industry Impact
           </h2>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
-            {['BNY Mellon', 'JPMorgan Chase', 'Mastercard', 'ValueLabs'].map((company) => (
-              <div key={company} className="bg-slate-900/50 border border-slate-900 p-4 rounded-xl flex items-center justify-center">
-                <span className="font-semibold text-slate-300 tracking-wide text-sm">{company}</span>
+          
+          <div className="space-y-6">
+            {/* Detailed BNY Highlight */}
+            <div className="bg-slate-900/40 border border-slate-900 p-6 rounded-xl relative overflow-hidden group">
+              <div className="absolute top-0 left-0 w-1 h-full bg-emerald-500"></div>
+              <div className="flex flex-wrap justify-between items-baseline mb-3 gap-2">
+                <h3 className="text-lg font-bold text-white">BNY Mellon</h3>
+                <span className="text-xs font-mono text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded">Featured Focus</span>
               </div>
-            ))}
+              <p className="text-slate-300 text-sm leading-relaxed">
+                Contributed to the Wealth Services Platform at BNY, developing and enhancing applications supporting Alternative Investments, Trading, Unified Managed Accounts (UMA), and Sleeves Management, enabling scalable portfolio management and investment operations for wealth management clients.
+              </p>
+            </div>
+
+            {/* Other Enterprise Partners */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              {['JPMorgan Chase', 'Mastercard', 'ValueLabs'].map((company) => (
+                <div key={company} className="bg-slate-900/20 border border-slate-900 p-4 rounded-xl flex items-center justify-center">
+                  <span className="font-semibold text-slate-400 tracking-wide text-sm">{company}</span>
+                </div>
+              ))}
+            </div>
           </div>
         </section>
 
