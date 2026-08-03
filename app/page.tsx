@@ -41,25 +41,84 @@ export default function Home() {
           </h2>
           
           <div className="space-y-6">
-            {/* Detailed BNY Highlight */}
+            {/* BNY Mellon */}
             <div className="bg-slate-900/40 border border-slate-900 p-6 rounded-xl relative overflow-hidden group">
               <div className="absolute top-0 left-0 w-1 h-full bg-emerald-500"></div>
               <div className="flex flex-wrap justify-between items-baseline mb-3 gap-2">
-                <h3 className="text-lg font-bold text-white">BNY Mellon</h3>
-                <span className="text-xs font-mono text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded">Featured Focus</span>
+                <div>
+                  <h3 className="text-lg font-bold text-white">Accenture – Bank of New York Mellon</h3>
+                  <p className="text-xs text-slate-400">Java Full Stack Engineer • New York City, NY</p>
+                </div>
+                <span className="text-xs font-mono text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded-full border border-emerald-500/20">June 2025 – Present</span>
               </div>
-              <p className="text-slate-300 text-sm leading-relaxed">
+              <p className="text-slate-300 text-sm leading-relaxed mb-3">
                 Contributed to the Wealth Services Platform at BNY, developing and enhancing applications supporting Alternative Investments, Trading, Unified Managed Accounts (UMA), and Sleeves Management, enabling scalable portfolio management and investment operations for wealth management clients.
               </p>
+              <ul className="text-slate-400 text-xs space-y-1.5 list-disc list-inside">
+                <li>Built Spring Boot microservices & REST APIs for trade order allocations, settlements, and sleeve rebalancing.</li>
+                <li>Developed Angular dashboards for real-time portfolio management on BNY&apos;s Bridge and Wove platforms.</li>
+                <li>Engineered event-driven reconciliation pipelines across multi-custody engines.</li>
+                <li>Leveraged AI tools (Claude, Windsurf, Devin) to accelerate refactoring and test generation.</li>
+              </ul>
             </div>
 
-            {/* Other Enterprise Partners */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-              {['JPMorgan Chase', 'Mastercard', 'ValueLabs'].map((company) => (
-                <div key={company} className="bg-slate-900/20 border border-slate-900 p-4 rounded-xl flex items-center justify-center">
-                  <span className="font-semibold text-slate-400 tracking-wide text-sm">{company}</span>
+            {/* JPMorgan Chase */}
+            <div className="bg-slate-900/40 border border-slate-900 p-6 rounded-xl relative overflow-hidden group">
+              <div className="absolute top-0 left-0 w-1 h-full bg-slate-700 group-hover:bg-emerald-500 transition-colors"></div>
+              <div className="flex flex-wrap justify-between items-baseline mb-3 gap-2">
+                <div>
+                  <h3 className="text-lg font-bold text-white">Accenture – JPMorgan Chase & Co.</h3>
+                  <p className="text-xs text-slate-400">Java Full Stack Developer • Jersey City, NJ</p>
                 </div>
-              ))}
+                <span className="text-xs font-mono text-slate-400 bg-slate-800 px-2.5 py-1 rounded-full">Jan 2024 – May 2025</span>
+              </div>
+              <p className="text-slate-300 text-sm leading-relaxed mb-3">
+                Engineered high-throughput REST APIs and client-side validation for the Customer Onboarding Lifecycle tool, reducing latency by 20% across Customer Due Diligence (CDD) workflows.
+              </p>
+              <ul className="text-slate-400 text-xs space-y-1.5 list-disc list-inside">
+                <li>Implemented Kafka-based asynchronous error handling for unique customer IDs, boosting processing efficiency by 25%.</li>
+                <li>Enhanced Angular-based onboarding interfaces integrated seamlessly with backend microservices.</li>
+                <li>Spearheaded monthly zero-downtime global production releases across China and Global environments.</li>
+              </ul>
+            </div>
+
+            {/* Mastercard */}
+            <div className="bg-slate-900/40 border border-slate-900 p-6 rounded-xl relative overflow-hidden group">
+              <div className="absolute top-0 left-0 w-1 h-full bg-slate-700 group-hover:bg-emerald-500 transition-colors"></div>
+              <div className="flex flex-wrap justify-between items-baseline mb-3 gap-2">
+                <div>
+                  <h3 className="text-lg font-bold text-white">Mastercard</h3>
+                  <p className="text-xs text-slate-400">SDE Consultant • St. Louis, MO</p>
+                </div>
+                <span className="text-xs font-mono text-slate-400 bg-slate-800 px-2.5 py-1 rounded-full">Sep 2022 – Dec 2023</span>
+              </div>
+              <p className="text-slate-300 text-sm leading-relaxed mb-3">
+                Architected and deployed microservices on Google Kubernetes Engine (GKE) and Docker for Mastercard Fraud Center, Stand-In, and TRE modules, cutting deployment times by 15%.
+              </p>
+              <ul className="text-slate-400 text-xs space-y-1.5 list-disc list-inside">
+                <li>Built real-time fraud monitoring UIs in Angular & React, improving internal business team operations.</li>
+                <li>Integrated AWS S3 for secure document handling and CloudWatch for application observability and log aggregation.</li>
+                <li>Refactored core enterprise libraries to increase SonarQube test coverage from 90% to 95%.</li>
+              </ul>
+            </div>
+
+            {/* ValueLabs */}
+            <div className="bg-slate-900/40 border border-slate-900 p-6 rounded-xl relative overflow-hidden group">
+              <div className="absolute top-0 left-0 w-1 h-full bg-slate-700 group-hover:bg-emerald-500 transition-colors"></div>
+              <div className="flex flex-wrap justify-between items-baseline mb-3 gap-2">
+                <div>
+                  <h3 className="text-lg font-bold text-white">ValueLabs</h3>
+                  <p className="text-xs text-slate-400">Software Engineer • Hyderabad, India</p>
+                </div>
+                <span className="text-xs font-mono text-slate-400 bg-slate-800 px-2.5 py-1 rounded-full">Jan 2019 – Dec 2020</span>
+              </div>
+              <p className="text-slate-300 text-sm leading-relaxed mb-3">
+                Developed and optimized enterprise Java applications using Spring Framework, Maven, and Gradle, achieving a 20% increase in data processing speed after upgrading JDK versions.
+              </p>
+              <ul className="text-slate-400 text-xs space-y-1.5 list-disc list-inside">
+                <li>Provisioned AWS EC2 instances and IAM roles into CI/CD deployment pipelines for cloud transaction processing.</li>
+                <li>Created RESTful APIs for user data CRUD operations, accelerating third-party system integrations.</li>
+              </ul>
             </div>
           </div>
         </section>
