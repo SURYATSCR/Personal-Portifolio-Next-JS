@@ -110,7 +110,7 @@ export default function Home() {
                   <h3 className="text-lg font-bold text-white">ValueLabs</h3>
                   <p className="text-xs text-slate-400">Software Engineer • Hyderabad, India</p>
                 </div>
-                <span className="text-xs font-mono text-slate-400 bg-slate-800 px-2.5 py-1 rounded-full">Jan 2019 – Dec 2020</span>
+                <span className="text-xs font-mono text-slate-400 bg-slate-800 px-2.5 py-1 rounded-full">July 2019 – Dec 2020</span>
               </div>
               <p className="text-slate-300 text-sm leading-relaxed mb-3">
                 Developed and optimized enterprise Java applications using Spring Framework, Maven, and Gradle, achieving a 20% increase in data processing speed after upgrading JDK versions.
