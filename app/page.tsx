@@ -19,7 +19,7 @@ export default function Home() {
           Professional Java Full Stack Engineer
         </p>
         <p className="text-base md:text-lg text-slate-400 max-w-2xl leading-relaxed mb-8">
-          Software Engineer with <strong className="text-emerald-400 font-semibold">5.5+ years of experience</strong> building scalable, high-performance enterprise applications in the Financial Services industry. Specializing in Wealth Management and Investment platforms.
+          Software Engineer with <strong className="text-emerald-400 font-semibold">5.5+ years of experience</strong> building scalable, high-performance enterprise applications in the Financial Services industry. Specializing in Trading, Wealth Management and Investment platforms.
         </p>
         <div className="flex flex-wrap gap-4">
           <a href="https://www.linkedin.com/in/suryat9090" target="_blank" rel="noreferrer" className="px-5 py-2.5 rounded-lg bg-emerald-500 text-slate-950 font-semibold hover:bg-emerald-400 transition-all shadow-lg shadow-emerald-500/20">
@@ -59,6 +59,7 @@ export default function Home() {
                 <li>Developed Angular dashboards for real-time portfolio management on BNY&apos;s Bridge and Wove platforms.</li>
                 <li>Engineered event-driven reconciliation pipelines across multi-custody engines.</li>
                 <li>Leveraged AI tools (Claude, Windsurf, Devin) to accelerate refactoring and test generation.</li>
+                <li>AI orchestration and MCP (Model Context Protocol) integrations with Splunk, Gitlab, Sonar, JIRA enabling AI-driven Confidence</li>
               </ul>
             </div>
 
@@ -67,7 +68,7 @@ export default function Home() {
               <div className="absolute top-0 left-0 w-1 h-full bg-slate-700 group-hover:bg-emerald-500 transition-colors"></div>
               <div className="flex flex-wrap justify-between items-baseline mb-3 gap-2">
                 <div>
-                  <h3 className="text-lg font-bold text-white">Accenture – JPMorgan Chase & Co.</h3>
+                  <h3 className="text-lg font-bold text-white">JPMorgan Chase & Co.</h3>
                   <p className="text-xs text-slate-400">Java Full Stack Developer • Jersey City, NJ</p>
                 </div>
                 <span className="text-xs font-mono text-slate-400 bg-slate-800 px-2.5 py-1 rounded-full">Jan 2024 – May 2025</span>
