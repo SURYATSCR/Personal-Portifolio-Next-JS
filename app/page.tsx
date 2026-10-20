@@ -154,6 +154,12 @@ export default function Home() {
                 Oracle Database, MySQL, MongoDB.
               </p>
             </div>
+            <div className="bg-slate-900/40 border border-slate-900 p-6 rounded-xl">
+              <h3 className="text-sm font-bold text-emerald-400 tracking-wider uppercase mb-4">AI Tools</h3>
+              <p className="text-slate-300 leading-relaxed text-sm">
+                ClaudeAI, DevinAI, AI-Orchestration, MCP-Connections.
+              </p>
+            </div>
           </div>
         </section>
 
@@ -182,14 +188,15 @@ export default function Home() {
               <li className="flex items-center gap-2">✔ System Design & Distributed Systems</li>
               <li className="flex items-center gap-2">✔ Cloud Native Architecture</li>
               <li className="flex items-center gap-2">✔ High Performance Java Optimizations</li>
+              <li className="flex items-center gap-2">✔ Accelerated AI-Driven Development</li>
             </ul>
           </div>
         </section>
 
         {/* Philosophy Blockquote */}
-        <section className="text-center max-w-xl mx-auto pt-8">
+        <section className="text-center max-w-xl mx-auto pt-9">
           <blockquote className="text-slate-400 italic font-medium">
-            "Building reliable software that solves real business problems."
+            "LETS CONNECT"
           </blockquote>
         </section>
 
