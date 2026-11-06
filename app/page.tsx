@@ -16,10 +16,10 @@ export default function Home() {
           Surya Chandra Tatireddy
         </h1>
         <p className="text-xl md:text-2xl font-medium text-slate-400 mb-6">
-          Professional Java Full Stack Engineer
+          Professional Full Stack Software Engineer
         </p>
         <p className="text-base md:text-lg text-slate-400 max-w-2xl leading-relaxed mb-8">
-          Software Engineer with <strong className="text-emerald-400 font-semibold">5.5+ years of experience</strong> building scalable, high-performance enterprise applications in the Financial Services industry. Specializing in Trading, Wealth Management and Investment platforms.
+          AI-driven Software Engineer with <strong className="text-emerald-400 font-semibold">5.5+ years of experience</strong> building scalable, high-performance enterprise applications in the Financial Services industry. Specializing in Trading, Wealth Management and Investment platforms.
         </p>
         <div className="flex flex-wrap gap-4">
           <a href="https://www.linkedin.com/in/suryat9090" target="_blank" rel="noreferrer" className="px-5 py-2.5 rounded-lg bg-emerald-500 text-slate-950 font-semibold hover:bg-emerald-400 transition-all shadow-lg shadow-emerald-500/20">
@@ -46,7 +46,7 @@ export default function Home() {
               <div className="absolute top-0 left-0 w-1 h-full bg-emerald-500"></div>
               <div className="flex flex-wrap justify-between items-baseline mb-3 gap-2">
                 <div>
-                  <h3 className="text-lg font-bold text-white">Accenture – Bank of New York Mellon</h3>
+                  <h3 className="text-lg font-bold text-white">Bank of New York Mellon</h3>
                   <p className="text-xs text-slate-400">Java Full Stack Engineer • New York City, NY</p>
                 </div>
                 <span className="text-xs font-mono text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded-full border border-emerald-500/20">June 2025 – Present</span>
@@ -57,7 +57,7 @@ export default function Home() {
               <ul className="text-slate-400 text-xs space-y-1.5 list-disc list-inside">
                 <li>Built Spring Boot microservices & REST APIs for trade order allocations, settlements, and sleeve rebalancing.</li>
                 <li>Developed Angular dashboards for real-time portfolio management on BNY&apos;s Bridge and Wove platforms.</li>
-                <li>Engineered event-driven reconciliation pipelines across multi-custody engines.</li>
+                <li>Explore AI-powered application architectures using Python-FastAPI</li>
                 <li>Leveraged AI tools (Claude, Windsurf, Devin) to accelerate refactoring and test generation.</li>
                 <li>AI orchestration and MCP (Model Context Protocol) integrations with Splunk, Gitlab, Sonar, JIRA enabling AI-driven Confidence</li>
               </ul>
@@ -133,13 +133,13 @@ export default function Home() {
             <div className="bg-slate-900/40 border border-slate-900 p-6 rounded-xl">
               <h3 className="text-sm font-bold text-emerald-400 tracking-wider uppercase mb-4">Backend Ecosystem</h3>
               <p className="text-slate-300 leading-relaxed text-sm">
-                Java, Spring Boot, Spring MVC, REST APIs, Microservices Architecture, Kafka Event-Driven Systems, JUnit, Mockito.
+                Java, Spring Boot, Spring MVC, Python, FastAPI, REST APIs, Microservices, Kafka Event-Driven Systems, JUnit.
               </p>
             </div>
             <div className="bg-slate-900/40 border border-slate-900 p-6 rounded-xl">
               <h3 className="text-sm font-bold text-emerald-400 tracking-wider uppercase mb-4">Frontend Engineering</h3>
               <p className="text-slate-300 leading-relaxed text-sm">
-                Angular, JavaScript, TypeScript, HTML5, CSS3, Responsive Single Page Applications (SPAs).
+                Angular, JavaScript, TypeScript, HTML5, Responsive Single Page Applications (SPAs).
               </p>
             </div>
             <div className="bg-slate-900/40 border border-slate-900 p-6 rounded-xl">
@@ -151,13 +151,13 @@ export default function Home() {
             <div className="bg-slate-900/40 border border-slate-900 p-6 rounded-xl">
               <h3 className="text-sm font-bold text-emerald-400 tracking-wider uppercase mb-4">Databases</h3>
               <p className="text-slate-300 leading-relaxed text-sm">
-                Oracle Database, MySQL, MongoDB.
+                Oracle SQL, MySQL, MongoDB.
               </p>
             </div>
             <div className="bg-slate-900/40 border border-slate-900 p-6 rounded-xl">
               <h3 className="text-sm font-bold text-emerald-400 tracking-wider uppercase mb-4">AI Tools</h3>
               <p className="text-slate-300 leading-relaxed text-sm">
-                ClaudeAI, DevinAI, AI-Orchestration, MCP-Connections.
+                ClaudeAI, DevinAI, AI-Orchestration, GenAI, MCP-Connections.
               </p>
             </div>
           </div>
@@ -186,9 +186,9 @@ export default function Home() {
             </h2>
             <ul className="grid grid-cols-1 gap-2 text-sm text-slate-400">
               <li className="flex items-center gap-2">✔ System Design & Distributed Systems</li>
-              <li className="flex items-center gap-2">✔ Cloud Native Architecture</li>
-              <li className="flex items-center gap-2">✔ High Performance Java Optimizations</li>
+              <li className="flex items-center gap-2">✔ New AI wave in FinTech: Applied AI, Agentic AI, LLM-powered Apps, RAG, MCP</li>
               <li className="flex items-center gap-2">✔ Accelerated AI-Driven Development</li>
+              <li className="flex items-center gap-2">✔ Cloud Native Architectures</li>
             </ul>
           </div>
         </section>
