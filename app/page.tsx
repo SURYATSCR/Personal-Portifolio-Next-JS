@@ -184,7 +184,7 @@ export default function Home() {
             <h2 className="text-xs font-bold tracking-widest text-slate-400 uppercase border-b border-slate-900 pb-2 mb-6">
               Current Engineering Focus
             </h2>
-            <ul className="grid grid-cols-1 gap-2 text-sm text-slate-400">
+            <ul className="grid grid-cols-1 gap-2 text-sm font-bold text-green-400">
               <li className="flex items-center gap-2">✔ System Design & Distributed Systems</li>
               <li className="flex items-center gap-2">✔ New AI wave in FinTech: Applied AI, Agentic AI, LLM-powered Apps, RAG, MCP</li>
               <li className="flex items-center gap-2">✔ Accelerated AI-Driven Development</li>
