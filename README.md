@@ -4,8 +4,6 @@ I am using this Bootstrap Project to represent my Personal Profile and attribute
 
 Click Here: https://suryachandra-reddy.vercel.app/
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
 ## Deploy on Vercel
