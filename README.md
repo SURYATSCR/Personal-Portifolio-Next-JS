@@ -3,6 +3,7 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 I am using this Bootstrap Project to represent my Personal Profile and attributes.
 
 Click Here: https://suryachandra-reddy.vercel.app/
+Technologies used: Angular(Typescript), Javascript, HTML, CSS
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
