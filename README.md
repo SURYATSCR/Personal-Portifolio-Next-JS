@@ -1,5 +1,7 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+I am using this Bootstrap Project to represent my Personal Profile and attributes.
+
 ## Getting Started
 
 First, run the development server:
